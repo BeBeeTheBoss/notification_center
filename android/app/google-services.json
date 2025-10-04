@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674056251059",
+    "project_id": "notification-center-400c7",
+    "storage_bucket": "notification-center-400c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674056251059:android:b49b641af13c1e239032c6",
+        "android_client_info": {
+          "package_name": "com.pro1global.notificationcenter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0lRdSM6dnUEx0Hjv2uTuY8VhcwARQloQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

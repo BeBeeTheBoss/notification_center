@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "notification-center",
+    "name": "Notify",
     "slug": "notification-center",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -11,12 +11,19 @@
     "ios": {
       "supportsTablet": true
     },
+    "splash":{
+      "image": "./assets/images/adaptive-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "android": {
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.pro1global.notificationcenter"
     },
     "web": {
       "bundler": "metro",
@@ -26,17 +33,22 @@
     "plugins": [
       "expo-router",
       [
-        "expo-splash-screen",
+        "expo-build-properties",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "android": {
+            "usesCleartextTraffic": true
+          }
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2b8dc3a1-097f-4702-b7de-732f2f994530"
+      }
     }
   }
 }
